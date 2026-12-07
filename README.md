@@ -205,10 +205,11 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 
 ## From the maintainers
 
-This list is maintained by 100monkeys.ai. We build the three projects below; they are listed here, separately, so that the entries above stay neutral.
+This list is maintained by 100monkeys.ai. We build the four projects below; they are listed here, separately, so that the entries above stay neutral.
 
 - [AEGIS by 100monkeys.ai](https://github.com/100monkeys-ai/aegis-orchestrator) - AGPL-3.0, self-hosted agent orchestrator, in beta, that enforces manifest-declared network and filesystem policy in the orchestrator and runs agents in isolated runtimes with durable workflow state.
 - [Carbon Forge](https://carbonforge.dev/) - Hosted source control and shared record for people and agents, where every revision and changeset is hash-chained and a landing is one all-or-nothing changeset. Public workspaces are free, and every account includes one free private workspace.
+- [SEAL by 100monkeys.ai](https://github.com/100monkeys-ai/seal-protocol) - Pre-alpha protocol that wraps each agent tool call in a signed, attested envelope binding it to a cryptographic identity, with integrity, non-repudiation and replay prevention, plus a standalone gateway (`aegis-seal-gateway`) that verifies envelopes and enforces policy before a tool runs, with an audit trail.
 - [Zaru](https://github.com/100monkeys-ai/zaru-cli) - Apache-2.0 terminal agent that writes every model reply, tool call, permission decision and tool result to a plain-text transcript. Pre-alpha.
 
 ## Contributing
