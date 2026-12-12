@@ -74,6 +74,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for traces, metrics and logs.
 - [Tempo](https://github.com/grafana/tempo) - Grafana's distributed tracing backend that stores traces in object storage.
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM experiments and agents, with tracing of each step.
+- [Uncoil](https://uncoil.dev) - Hosted tracing for AI agents that records each run's steps, tool calls, model calls, token costs and failures, with TypeScript and Python SDKs and an EU region.
 - [Weave](https://github.com/wandb/weave) - Weights & Biases toolkit for tracing and evaluating AI-powered applications.
 
 ## Gateways and proxies
