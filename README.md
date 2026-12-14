@@ -139,6 +139,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 ## Evaluation with recorded runs
 
 - [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) - Synthetic recovery-testing harness that records tool calls, checks completion claims against persisted ticket state and exports local replay and comparison reports.
+- [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Rechecks recorded TypeScript agent runs for missing tools, disallowed calls and step order.
 - [Agenta](https://github.com/Agenta-AI/agenta) - Open-source workspace for building agents and LLM applications with prompt versioning, evaluation and tracing.
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - Environment for evaluating prompt injection attacks and defences on tool-using LLM agents.
 - [ControlArena](https://github.com/UKGovernmentBEIS/control-arena) - UK AI Security Institute's settings and protocols for AI control experiments, built on Inspect.
