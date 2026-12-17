@@ -100,6 +100,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 ## Policy, guardrails and governance
 
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) - Microsoft's toolkit for agent policy enforcement, zero-trust identity, execution sandboxing and reliability engineering.
+- [AI Crawler & robots.txt Audit](https://github.com/Pocketaigc/ai-crawler-robots-audit) - Open-source Python CLI and companion web checker at maxgrowth.ai that audits RFC 9309 robots.txt rules, llms.txt, and sitemap.xml across 22 AI crawlers and produces reproducible JSON and Markdown audit reports.
 - [AI Verify](https://github.com/aiverify-foundation/aiverify) - Testing toolkit from the AI Verify Foundation for checking AI systems against governance principles and producing reports.
 - [Cedar](https://github.com/cedar-policy/cedar) - Policy language and evaluation engine for authorisation decisions that can be analysed and audited.
 - [Guardrails](https://github.com/guardrails-ai/guardrails) - Python framework that validates LLM inputs and outputs against declared validators.
