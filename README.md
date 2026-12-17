@@ -73,6 +73,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [RagaAI Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) - Python SDK for agent observability that traces agent, LLM and tool calls and shows them as a timeline and execution graph.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for traces, metrics and logs.
 - [Tempo](https://github.com/grafana/tempo) - Grafana's distributed tracing backend that stores traces in object storage.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform that records agent runs, model calls and tool calls as traces, and lets LLM-judge detectors check them. Self-hosted or cloud.
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM experiments and agents, with tracing of each step.
 - [Weave](https://github.com/wandb/weave) - Weights & Biases toolkit for tracing and evaluating AI-powered applications.
 
