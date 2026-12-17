@@ -167,6 +167,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [lakeFS](https://github.com/treeverse/lakeFS) - Version control for data lakes, with commits, branches and reproducible snapshots of object storage.
 - [Marquez](https://github.com/MarquezProject/marquez) - Reference implementation of OpenLineage that collects and visualises job and dataset lineage.
 - [Model Transparency](https://github.com/sigstore/model-transparency) - Library and CLI for signing and verifying machine learning models.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - CLI that verifies packaged AI observation files against their manifest offline.
 - [Rekor](https://github.com/sigstore/rekor) - Sigstore's append-only, verifiable transparency log for signed software supply-chain metadata.
 - [SLSA Verifier](https://github.com/slsa-framework/slsa-verifier) - Tool for verifying SLSA build provenance against an artifact.
 - [SynthID Text](https://github.com/google-deepmind/synthid-text) - Google DeepMind's reference implementation of a watermark for generated text and its detector.
