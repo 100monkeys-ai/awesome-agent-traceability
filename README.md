@@ -137,6 +137,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [Graphiti](https://github.com/getzep/graphiti) - Framework for temporally aware knowledge graphs for agents, which record when each fact held and the episode it came from.
 - [Letta](https://github.com/letta-ai/letta) - Platform for stateful agents whose memory and state are persisted and can be inspected.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI agents that stores, updates and retrieves memories, with a history of changes to each memory.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Evaluation with recorded runs
 
