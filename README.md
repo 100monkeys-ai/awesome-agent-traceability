@@ -150,6 +150,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation and testing library for LLM agents.
 - [HELM](https://github.com/stanford-crfm/helm) - Stanford CRFM framework for holistic, reproducible and transparent evaluation of foundation models.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - The UK AI Security Institute's framework for LLM and agent evaluations, which writes a log of every sample, message and tool call.
+- [Karnamag](https://github.com/MahdiNavaei/Karnamag) - Local-preview Python toolkit and workbench for inspecting recorded model and tool interactions, replaying recorded responses without network calls, comparing traces and evaluating observed-trace policies.
 - [Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - EleutherAI framework for evaluating language models on many tasks, with options to log every sample.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry of benchmarks for evaluating LLMs and LLM systems.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - CLI and library for testing and red-teaming prompts, agents and RAG pipelines with stored, comparable results.
