@@ -175,6 +175,7 @@ Entries are chosen for what they make traceable, not for popularity. Each descri
 - [Tessera](https://github.com/transparency-dev/tessera) - Go library for building tile-based transparency logs.
 - [Trillian](https://github.com/google/trillian) - Verifiable data store built on Merkle trees, used to run transparency logs.
 - [verifiable-log](https://github.com/Kopachelli/verifiable-log) - Append-only, SHA-256 hash-chained log for agent actions and audit trails, with pluggable stores and standalone verification.
+- [Wizard Watcher Verifier](https://github.com/WizardWatcher/verifier) - Checks proof files and signed evidence exports from Wizard Watcher agent channels against the public Rekor log.
 
 ## Papers
 
